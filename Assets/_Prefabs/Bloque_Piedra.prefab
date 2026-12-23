@@ -153,3 +153,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31f509fae72eb3f438428a3fe4e66c2a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bloque_Piedra
+  resistencia: 1
+  AumentarPuntaje:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: Puntaje, Assembly-CSharp
+        m_MethodName: AumentarPuntaje
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 500
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
