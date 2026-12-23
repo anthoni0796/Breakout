@@ -154,6 +154,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bloque
   resistencia: 1
+  opciones: {fileID: 11400000, guid: c4f41fcbe26427a4cb1f851f47f4ae7c, type: 2}
   AumentarPuntaje:
     m_PersistentCalls:
       m_Calls:

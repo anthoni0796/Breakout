@@ -155,6 +155,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bloque
   resistencia: 1
+  opciones: {fileID: 11400000, guid: c4f41fcbe26427a4cb1f851f47f4ae7c, type: 2}
+  AumentarPuntaje:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &9220786671906943297
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -168,3 +172,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bloque_Largo
   resistencia: 1
+  opciones: {fileID: 0}
+  AumentarPuntaje:
+    m_PersistentCalls:
+      m_Calls: []

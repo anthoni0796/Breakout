@@ -216,6 +216,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
   ObjetosGuardar:
   - {fileID: 11400000, guid: 339929bbd51e66b49b1edd0632d0cf70, type: 2}
+  - {fileID: 11400000, guid: aeb3e5bb5ac9087458bd7928253d5afa, type: 2}
+  - {fileID: 11400000, guid: 3b5ad8e44913c534d9652de21235415a, type: 2}
 --- !u!4 &33089649
 Transform:
   m_ObjectHideFlags: 0
