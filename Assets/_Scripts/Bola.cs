@@ -6,6 +6,7 @@ public class Bola : MonoBehaviour
 {
     bool isGameStarted;
     [SerializeField] public float VelocidadBola = 10.0f;
+    public Opciones opciones;
     Vector3 ultimaPosicion = Vector3.zero;
     Vector3 direccion = Vector3.zero;
     Rigidbody rigidBody;
@@ -19,10 +20,33 @@ public class Bola : MonoBehaviour
     void Start()
     {
         isGameStarted = false;
-        Vector3 posicionInicial = GameObject.FindGameObjectsWithTag("Jugador")[0].transform.position;
+
+        switch (opciones.NivelDificultad)
+        {
+            case Opciones.dificultad.facil:
+                VelocidadBola = opciones.velocidadBola;
+                break;
+
+            case Opciones.dificultad.medio:
+                VelocidadBola = opciones.velocidadBola * 1.25f;
+                break;
+
+            case Opciones.dificultad.dificil:
+                VelocidadBola = opciones.velocidadBola * 1.5f;
+                break;
+        }
+
+        Vector3 posicionInicial =
+            GameObject.FindGameObjectsWithTag("Jugador")[0].transform.position;
+
         posicionInicial.y += 3;
+
         this.transform.position = posicionInicial;
-        this.transform.SetParent(GameObject.FindGameObjectsWithTag("Jugador")[0].transform);
+
+        this.transform.SetParent(
+            GameObject.FindGameObjectsWithTag("Jugador")[0].transform
+        );
+
         rigidBody = this.gameObject.GetComponent<Rigidbody>();
     }
 

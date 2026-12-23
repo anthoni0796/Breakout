@@ -6,8 +6,8 @@ using UnityEngine.Events;
 public class Bloque : MonoBehaviour
 {
     public int resistencia = 1;
+    public Opciones opciones;
     public UnityEvent AumentarPuntaje;
-
 
     public void OnCollisionEnter(Collision collision)
     {
@@ -21,17 +21,31 @@ public class Bloque : MonoBehaviour
     {
         Vector3 direccion = collision.contacts[0].point - transform.position;
         direccion = direccion.normalized;
-        collision.rigidbody.linearVelocity = collision.gameObject.GetComponent<Bola>().VelocidadBola * direccion;
+
+        collision.rigidbody.linearVelocity =
+            collision.gameObject.GetComponent<Bola>().VelocidadBola * direccion;
+
         resistencia--;
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    protected virtual void Start()
     {
-        
+        switch (opciones.NivelDificultad)
+        {
+            case Opciones.dificultad.facil:
+                resistencia += 0;
+                break;
+
+            case Opciones.dificultad.medio:
+                resistencia += 1;
+                break;
+
+            case Opciones.dificultad.dificil:
+                resistencia += 2;
+                break;
+        }
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (resistencia <= 0)
@@ -39,12 +53,10 @@ public class Bloque : MonoBehaviour
             AumentarPuntaje.Invoke();
             Destroy(this.gameObject);
         }
-
     }
 
     public virtual void RebotarBola()
     {
-        
 
     }
 }

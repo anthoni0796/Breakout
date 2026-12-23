@@ -155,6 +155,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bola
   VelocidadBola: 10
+  opciones: {fileID: 11400000, guid: c4f41fcbe26427a4cb1f851f47f4ae7c, type: 2}
   BolaDestruida:
     m_PersistentCalls:
       m_Calls:
